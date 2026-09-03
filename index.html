@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cryptix Society — Resources</title>
+  <meta name="description" content="Curated learning resources for Cryptix Society members: ethical hacking, forensics, web security, cryptography, reverse engineering, networking, OSINT, CTF platforms and advanced YouTube channels." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%230F1216'/%3E%3Ctext x='4' y='17' font-family='monospace' font-size='16' fill='%23E8A33D'%3E%3E%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <span class="brand">
+      <span class="prompt-user">cryptix</span><span class="prompt-sep">@</span><span class="prompt-user">society</span><span class="prompt-sep">:~$</span>
+      <span class="prompt-cmd">resources</span><span class="cursor"></span>
+    </span>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle category menu">menu</button>
+
+    <div class="search-wrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="7"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+      <input id="search-input" type="text" placeholder="Search resources…" autocomplete="off" />
+    </div>
+    <span class="result-count" id="result-count"></span>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar" id="sidebar">
+      <div class="sidebar-note">Jump to a topic, or search above.</div>
+      <ul class="nav-list" id="nav-list"></ul>
+    </nav>
+
+    <main id="main-content">
+      <div class="intro">
+        <h1>Cryptix Society resource hub</h1>
+        <p>A living reference for members — set up your lab, then work through whichever field interests you. Everything here is free.</p>
+        <p>Something missing? Add it in <code>js/data.js</code> — see the README in this project for how.</p>
+      </div>
+      <!-- category sections are rendered here by js/app.js -->
+    </main>
+  </div>
+
+  <p class="no-results" id="no-results">No resources match that search.</p>
+
+  <footer class="site-footer">
+    <p>Built for Cryptix Society. Self-hosted, no backend, no tracking — this is a static site: <code>index.html</code> + a JSON-like data file. Fork it, edit <code>js/data.js</code>, and redeploy.</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
