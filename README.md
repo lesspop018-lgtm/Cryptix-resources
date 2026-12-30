@@ -2,27 +2,18 @@
 
 A small, self-hosted reference site for society members. Built from the
 society's original resource document, with the rest of the fields
-(web security, reverse engineering, networking, OSINT, CTF
-platforms, advanced YouTube channels...) added as a starting point for
+(web security, networking, OSINT, CTF
+platforms, advanced YouTube channels) added as a starting point for
 the group to review.
 
-No build step, no framework, no backend. It's three files:
+It's three files:
 
-```
 index.html        the page shell
 css/styles.css     styling
 js/data.js         every category, resource, and project — edit this one
 js/app.js          renders data.js into the page, handles search
-```
 
-## Hosting it
 
-Any static file host works, since there's nothing to build or run.
-Pick whichever is easiest for the society to keep updating:
-
-- **GitHub Pages** (free, and pairs well with members submitting resources
-  as pull requests): push this folder to a repo, then in the repo's
-  Settings → Pages, set the source to your main branch.
 
 ## Adding or editing a resource
 
@@ -60,3 +51,6 @@ get its own section automatically. Give at least one resource that same
 This mirrors the doc's "add your own projects" section. There's no
 submission form it's just an array (`PROJECTS` in `js/data.js`) that
 starts empty.
+
+
+Code by Debadutta Sahoo & Hosted by Harshiv Mittal
