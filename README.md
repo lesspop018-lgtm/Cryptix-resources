@@ -1,4 +1,4 @@
-# Cryptix Society — Resources
+# Cryptix Society Resources
 
 A small, self-hosted reference site for society members. Built from the
 society's original resource document, with the rest of the fields
